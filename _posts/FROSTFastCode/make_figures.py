@@ -1,4 +1,4 @@
-"""Figures for the FROST Fast post (SVG). Run from this folder: python make_figures.py   (~2 s)
+"""Figures for the FROST BITE post (SVG). Run from this folder: python make_figures.py   (~2 s)
 
 data/ holds the benchmark output (frost-data/fast): bench_atoms.json (HelFEM at its fastest setting for each target
 against hfatom, medians of repeats), helfem_scan.jsonl (every HelFEM run of the settings scan), other_pyscf.json
