@@ -20,7 +20,8 @@ math: true
 - [The Integrals at the Heart of Hartree-Fock Theory]({% post_url 2026-05-10-HFIntegrals %}): Every integral the basis-set approach needs, derived from scratch
 - **Hartree–Fock to 500 Significant Figures with FROST**: You are here, and we throw the basis set away
 - [FROST II, Certified Hartree–Fock from Neon to Xenon]({% post_url 2026-11-02-FROST-II-Hartree-Fock %}): We add $$p$$ and $$d$$ shells
-- [FROST Fast, the Hartree–Fock Limit in Milliseconds]({% post_url 2026-11-04-FROST-Fast-Hartree-Fock %}): We trade digits for speed
+- [FROST III, Certified Hartree–Fock for Diatomic Molecules]({% post_url 2026-11-04-FROST-III-Hartree-Fock %}): We add a second nucleus
+- [FROST BITE, the Hartree–Fock Limit in Milliseconds]({% post_url 2026-11-05-FROST-Fast-Hartree-Fock %}): We trade digits for speed
 
 <style>
 .he-ruler { margin: 1.4rem 0 0.4rem; padding: 1rem 1.1rem; border: 1px solid rgba(100,116,139,.35); border-radius: 10px; overflow-x: auto; }

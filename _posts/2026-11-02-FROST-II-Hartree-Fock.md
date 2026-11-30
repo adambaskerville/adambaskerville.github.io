@@ -20,7 +20,8 @@ math: true
 - [The Integrals at the Heart of Hartree-Fock Theory]({% post_url 2026-05-10-HFIntegrals %}): Every integral the basis-set approach needs, derived from scratch
 - [Hartree–Fock to 500 Significant Figures with FROST]({% post_url 2026-10-29-FROST-Hartree-Fock %}): We throw the basis set away, for helium and beryllium
 - **FROST II, Certified Hartree–Fock from Neon to Xenon**: You are here, and we add $$p$$ and $$d$$ shells
-- [FROST Fast, the Hartree–Fock Limit in Milliseconds]({% post_url 2026-11-04-FROST-Fast-Hartree-Fock %}): We trade digits for speed
+- [FROST III, Certified Hartree–Fock for Diatomic Molecules]({% post_url 2026-11-04-FROST-III-Hartree-Fock %}): We add a second nucleus
+- [FROST BITE, the Hartree–Fock Limit in Milliseconds]({% post_url 2026-11-05-FROST-Fast-Hartree-Fock %}): We trade digits for speed
 
 <style>
 .he-ruler { margin: 1.4rem 0 0.4rem; padding: 1rem 1.1rem; border: 1px solid rgba(100,116,139,.35); border-radius: 10px; overflow-x: auto; }
@@ -461,7 +462,7 @@ One of the easiest mistakes with high precision calculations, from extensive exp
 
 - **$$f$$ shells.** The remaining closed-shell atoms of Cinal's set, barium, ytterbium, mercury, radon, radium and nobelium, add an $$f$$ shell or more electrons. Neither changes the formulation: the multipoles go up to $$k = 6$$ and the certificate is unchanged. The cost per digit grows with the number of potentials and with the stiffness through the number of segments, so these are patience rather than ideas
 - **Open shells** need the restricted open-shell energy expression with its additional couplings
-- **Diatomic molecules.** The radial ODEs become PDEs in prolate spheroidal coordinates, and the method would need a two-dimensional analogue of the Taylor segments. I have no idea yet how to do that, which is exactly why it is interesting
+- **Diatomic molecules.** The radial ODEs become PDEs in prolate spheroidal coordinates, and the method would need a two-dimensional analogue of the Taylor segments. I have no idea yet how to do that, which is exactly why it is interesting. *Update: wrong again, see [FROST III]({% post_url 2026-11-04-FROST-III-Hartree-Fock %}), where the right coordinates and a Legendre expansion turn the molecule back into ODEs*
 - **A lower bound.** As before, the distance to the limit comes from an independent run and the exponential decay of the wall error, not a theorem. A certified *lower* bound for a nonlinear eigenproblem at this precision is still an open problem, so answers on a postcard again please
 
 # References
